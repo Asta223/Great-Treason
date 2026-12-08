@@ -1,0 +1,7 @@
+# 宣传片物料（含 55MB MP4 与关键帧，体积过大，不入库）
+宣传片/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
